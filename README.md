@@ -1,5 +1,7 @@
 # BotOrg for Windows 11 x64
 
-**[Download the latest release](https://github.com/oluisrel/BotOrg-releases/releases/latest)** · [Browse all releases](https://github.com/oluisrel/BotOrg-releases/releases)
+**[BotOrg v2026.12.24.4 — Latest release](https://github.com/oluisrel/BotOrg-releases/releases/latest)** · [Browse all releases](https://github.com/oluisrel/BotOrg-releases/releases)
 
-Open **Assets** on the release page and select the installer ending in `-x64.exe`. Check the release notes for signing status and known limitations.
+[Download the Windows x64 installer](https://github.com/oluisrel/BotOrg-releases/releases/download/v2026.12.24.4/BotOrg-Setup-2026.12.24.4-x64.exe) · [SHA-256 checksum](https://github.com/oluisrel/BotOrg-releases/releases/download/v2026.12.24.4/SHA256SUMS.txt)
+
+**Unsigned build.** Automatic installation is unavailable. Open **Assets** on the release page and select the installer ending in `-x64.exe`. Check the release notes for signing status and known limitations.
