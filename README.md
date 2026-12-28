@@ -1,9 +1,9 @@
 # Tokode for Windows 11 x64
 
-Tokode is a harness for AI-based agentic project management.
+Tokode is an AI project management harness for Windows.
 
-**[Tokode v2026.12.27.13 — Latest release](https://github.com/oluisrel/Tokode-releases/releases/latest)** · [Browse all releases](https://github.com/oluisrel/Tokode-releases/releases)
+**[Tokode v2026.12.28.1 — Latest release](https://github.com/oluisrel/Tokode-releases/releases/latest)** · [Browse all releases](https://github.com/oluisrel/Tokode-releases/releases)
 
-[Download the Windows x64 installer](https://github.com/oluisrel/Tokode-releases/releases/download/v2026.12.27.13/Tokode-Setup-2026.12.27.13-x64.exe) · [SHA-256 checksum](https://github.com/oluisrel/Tokode-releases/releases/download/v2026.12.27.13/SHA256SUMS.txt)
+[Download the Windows x64 installer](https://github.com/oluisrel/Tokode-releases/releases/download/v2026.12.28.1/Tokode-Setup-2026.12.28.1-x64.exe) · [SHA-256 checksum](https://github.com/oluisrel/Tokode-releases/releases/download/v2026.12.28.1/SHA256SUMS.txt)
 
-**Unsigned build.** The update notice is for manual downloads. Automatic installation is disabled pending trusted signing. Download this build manually. Open **Assets** on the release page and select the installer ending in `-x64.exe`. Check the release notes for signing status and known limitations.
+**Unsigned preview build.** Verify the SHA-256 checksum manually before installing. Automatic in-app installation remains disabled until signed releases are enabled. See the release notes and Verification.md on the release page for current changes, signing status, and known limitations.
