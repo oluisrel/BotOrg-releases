@@ -2,29 +2,25 @@
 
 Official Windows x64 release builds for **Tokode** — a harness for AI-based agentic project management.
 
-## Latest Release: v2026.12.28.7 (Unsigned Preview)
+## Latest Release: v2026.12.28.8 (Unsigned Preview)
 
 ### Fixes
-1. Fixed alternative numeric values, range exclusions, German compound numeric subjects, and French inclusive lower-bound clauses being misread during final verification.
-2. Fixed explicitly prohibited embedded payloads inside SVG data URIs, XML child elements, and nested HTML elements bypassing publication checks.
-3. Fixed exhausted account-wide provider quotas, lowercase family identifiers, and expired family usage snapshots being misattributed or bypassed during model admission and status display.
-4. Fixed contextual help tooltips being hidden behind modal dialogues and click interactions closing visible tooltips.
-5. Fixed contradictory Project Director messaging and run-limit default labels in the New Project dialogue.
-6. Fixed missing run costs displaying as $0.00 in Stats & usage instead of accurately separating estimated API-equivalent value from unreported metered charges.
-7. Fixed duplicate bot assignments allowing an already engaged bot to be selected for another role in the same or another unfinished project.
+1. Fixed explicitly prohibited embedded payloads inside encoded markup attributes and folded structured-text fields bypassing publication checks.
+2. Fixed chosen bot identities being silently reassigned to other bots during project creation and team updates.
+3. Fixed partially reported multi-call charges appearing as complete and conflicting provider billing receipts silently overwriting earlier amounts in usage summaries.
+4. Fixed project-scoped roster availability queries allowing exclusion parameters for bots outside the authorised project scope.
+5. Fixed clear compound numerical requirements with exclusions or multilingual alternatives triggering unnecessary clarification prompts.
+6. Fixed mixed-direction language names and secondary labels aligning to opposite edges on the Language settings page.
+7. Fixed ambiguous legacy five-run defaults lacking preference history being silently changed to ten during migration.
 
 ### Changes
-1. Refined the New Project dialogue into Project brief, Organisation & staffing, and collapsible Advanced settings with a fixed footer, minutes-based run time limits, and live team previews.
-2. Added a dedicated Language page under Settings → App & Defaults with selectable language cards and removed the duplicate language dropdown from Appearance.
-3. Defaulted new projects to inherit the application language automatically, with an explicit working-language override available in Advanced settings.
-4. Upgraded Stats & usage with estimated API-equivalent cost totals, priced-run coverage, separate actual metered charges, provider-level estimates, and a locally cached pricing catalogue.
-5. Enforced one permanent identity and single live reservation per roster bot across the bot selector, organisation charts, project commissioning, revisions, and native interfaces, with safe conflict recovery.
-6. Preserved ambiguous legacy run-budget settings alongside an explicit one-time choice in Settings to adopt the 10-run factory default or keep 5.
+1. Added explicit preference-policy version tracking and synchronized explanatory defaults in Resource & Concurrency settings while preserving ambiguous legacy five-run profiles with a one-time choice to adopt ten or keep five.
+2. Added audited usage-receipt reconciliation and correction support so conflicting or incomplete metered billing records remain transparent in usage reporting.
 
 ## Download & Checksum Verification
 
 Download the latest release assets from [Releases](https://github.com/oluisrel/Tokode-releases/releases/latest):
-- `Tokode-Setup-2026.12.28.7-x64.exe` — Windows x64 installer
+- `Tokode-Setup-2026.12.28.8-x64.exe` — Windows x64 installer
 - `SHA256SUMS.txt` — SHA-256 checksum for verifying the installer
 - `latest.json` — Update notification manifest (`notificationOnly: true`)
 - `RELEASE_NOTES.md` — Release notes
@@ -32,8 +28,8 @@ Download the latest release assets from [Releases](https://github.com/oluisrel/T
 
 Verify the installer checksum in PowerShell before running it:
 ```powershell
-Get-FileHash .\Tokode-Setup-2026.12.28.7-x64.exe -Algorithm SHA256
+Get-FileHash .\Tokode-Setup-2026.12.28.8-x64.exe -Algorithm SHA256
 ```
-Expected SHA-256: `2BE80A09E6F0AC627FA71D8CEC06D36705B4CCAF454F8B57C0A714985B7E8C7D`
+Expected SHA-256: `8A56B5F1F25F6F3E8B1D0D18B9AF5E673F6AC72A810729A415CC16A339111614`
 
 > **Notice:** Current preview builds are unsigned (`NotSigned`). Automatic in-app installation remains disabled (`notificationOnly: true`) until signed releases are provisioned. Existing local projects, settings, and workspaces are preserved across upgrades.
