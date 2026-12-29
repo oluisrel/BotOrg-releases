@@ -2,26 +2,24 @@
 
 Official Windows x64 release builds for **Tokode** — a harness for AI-based agentic project management.
 
-## Latest Release: v2026.12.28.10 (Unsigned Preview)
+## Latest Release — [v2026.12.28.11](https://github.com/oluisrel/Tokode-releases/releases/latest)
 
 ### Fixes
-1. Fixed deliverable collection restoration allowing files modified outside Tokode or carrying mismatched integrity hashes to be restored silently, and preserved each file's original author attribution.
-2. Fixed video and audio verification treating scene timing intervals as overall duration limits or expecting separate audio files when none were requested.
-3. Fixed deliverable recovery actions not verifying the current project brief revision, active deliverable version, or duplicate-operation protection before applying changes.
-4. Fixed usage cost reporting displaying misleading zero-cost totals when metered provider receipts had unverified pricing or missing token metrics.
-5. Fixed multi-byte Unicode text being corrupted across split output chunks during long streaming agent responses.
-6. Fixed task prerequisite links silently ignoring conditionally skipped upstream tasks instead of enforcing explicit trigger rules.
+
+1. Prevented task conditions from waiving mandatory file deliveries.
+2. Rechecked evidence before applying conditional decisions.
+3. Fixed planning for independent conditional branches and required dependencies.
+4. Improved multilingual instructions and Malay language selection.
+5. Separated video timing cues and supplied footage from delivery duration.
 
 ### Changes
-1. Expanded interface and project language support from ten to twenty languages, including full right-to-left layout support for Arabic, Hebrew, and Persian, with a searchable language picker.
-2. Added a Restore verified deliverables action in the desktop task drawer so Sponsors can inspect and restore incomplete deliverable collections directly in the app.
-3. Added support for divisional and nested multi-manager organisation charts, independent sibling workstreams, and conditional task activation across the desktop app, CLI, and MCP interface.
-4. Updated the Home subtitle to "Agentic Project Management" across all twenty supported languages while preserving the approved About wording.
+
+1. Distinguished skipped work from delivered tasks in project reports.
 
 ## Download & Checksum Verification
 
 Download the latest release assets from [Releases](https://github.com/oluisrel/Tokode-releases/releases/latest):
-- `Tokode-Setup-2026.12.28.10-x64.exe` — Windows x64 installer
+- `Tokode-Setup-2026.12.28.11-x64.exe` — [Windows x64 installer](https://github.com/oluisrel/Tokode-releases/releases/download/v2026.12.28.11/Tokode-Setup-2026.12.28.11-x64.exe)
 - `SHA256SUMS.txt` — SHA-256 checksum for verifying the installer
 - `latest.json` — Update notification manifest (`notificationOnly: true`)
 - `RELEASE_NOTES.md` — Release notes
@@ -29,8 +27,8 @@ Download the latest release assets from [Releases](https://github.com/oluisrel/T
 
 Verify the installer checksum in PowerShell before running it:
 ```powershell
-Get-FileHash .\Tokode-Setup-2026.12.28.10-x64.exe -Algorithm SHA256
+Get-FileHash .\Tokode-Setup-2026.12.28.11-x64.exe -Algorithm SHA256
 ```
-Expected SHA-256: `F13DA1D6F2956B373A81B691E7A0EBEA2FE20BDCC62644C188C593A61613289D`
+Expected SHA-256: `66EEA7DE04EE95A6F557D5DC5B290DA97ADF86DC95BF6ACF2B04736C437DC1C7`
 
-> **Notice:** Current preview builds are unsigned (`NotSigned`). Automatic in-app installation remains disabled (`notificationOnly: true`) until signed releases are provisioned. Existing local projects, settings, and workspaces are preserved across upgrades.
+> **Notice:** This Windows build is unsigned (`NotSigned`). Automatic in-app installation remains disabled (`notificationOnly: true`) until signed releases are provisioned. Back up your profile and close Tokode before installation.
